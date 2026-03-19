@@ -1,0 +1,7 @@
+fastapi
+langchain
+vllm
+uvicorn
+httpx
+langchain-openai
+langchain-community
